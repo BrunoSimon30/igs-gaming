@@ -9,7 +9,7 @@ export default function Contact() {
     email: "",
     phone: "",
     message: "",
-  });
+  }); 
 
   const submitContactForm = async () => {
     const axios = require('axios');
